@@ -1,0 +1,8 @@
+SkillKwiz Candidate Report
+
+Candidate: K. Pradeep Kishor
+Skills: C#, Java, SQL
+Percentile Score: 85
+Location: Bangalore
+
+This is a dummy report file.
